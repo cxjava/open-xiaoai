@@ -47,7 +47,7 @@
 
 ### 环境依赖
 
-- Go 1.21+
+- Go 1.27+
 - `python3`、`squashfs-tools`（提供 `unsquashfs` / `mksquashfs`）、`patch`、`openssl`、`file`、`xz-utils`
 
 macOS：
