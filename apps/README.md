@@ -1,3 +1,5 @@
+简体中文 | [English](README_EN.md) | [Русский](README_RU.md)
+
 # apps/
 
 本目录存放可独立部署运行的二进制项目，每个子目录都有自己的 `go.mod`、`build.sh` 与 `README.md`。

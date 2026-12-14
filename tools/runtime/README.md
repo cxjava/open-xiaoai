@@ -1,3 +1,5 @@
+简体中文 | [English](README_EN.md) | [Русский](README_RU.md)
+
 # Open-XiaoAI Runtime
 
 小爱音箱 ARMv7 交叉编译 + 模拟运行环境（基于 OH2P v1.58.1 固件）

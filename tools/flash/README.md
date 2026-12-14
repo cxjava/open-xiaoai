@@ -1,3 +1,5 @@
+简体中文 | [English](README_EN.md) | [Русский](README_RU.md)
+
 # Open-XiaoAI Flash Tool
 
 小爱音箱刷机工具（macOS 专用版）

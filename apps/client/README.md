@@ -1,3 +1,5 @@
+简体中文 | [English](README_EN.md) | [Русский](README_RU.md)
+
 # Open-XiaoAI Client (Go)
 
 使用 Go 编写的小爱音箱补丁程序，跑在小爱音箱上，把音箱的麦克风、播放状态、shell 等能力通过 WebSocket 暴露给 Server 端。

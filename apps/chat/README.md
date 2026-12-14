@@ -1,3 +1,5 @@
+简体中文 | [English](README_EN.md) | [Русский](README_RU.md)
+
 # Open-XiaoAI x Chat (Go)
 
 **文本流式 + TTS**：小爱音箱接入 OpenAI 兼容 API 的 Go Server，单二进制部署。

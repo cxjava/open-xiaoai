@@ -1,3 +1,5 @@
+简体中文 | [English](README_EN.md) | [Русский](README_RU.md)
+
 # lx-go
 
 一个用 Go（[goja](https://github.com/dop251/goja) + `goja_nodejs`）跑 [lx-music](https://github.com/lyswhut/lx-music-desktop) 自定义音源脚本的独立服务，对外暴露一套兼容 [pkg/music](../music) 期望的 "LX Sync Server" 风格 HTTP 接口。

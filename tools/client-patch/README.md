@@ -1,3 +1,5 @@
+简体中文 | [English](README_EN.md) | [Русский](README_RU.md)
+
 # tools/client-patch
 
 使用 Golang 实现的小爱音箱固件补丁工具。包含完整的 OTA 下载、固件提取、打补丁、打包流程，单二进制完成固件制作。
