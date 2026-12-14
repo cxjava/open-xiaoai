@@ -1,3 +1,5 @@
+简体中文 | [English](README_EN.md) | [Русский](README_RU.md)
+
 # Open-XiaoAI x Gemini Live API (Go)
 
 **实时音频（Gemini Live）**：小爱音箱接入 [Gemini Live API](https://ai.google.dev/gemini-api/docs/live) 的 Go Server，单二进制部署。

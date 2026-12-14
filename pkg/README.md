@@ -1,3 +1,5 @@
+简体中文 | [English](README_EN.md) | [Русский](README_RU.md)
+
 # pkg/
 
 本目录存放被 [`apps/`](../apps/) 中模块 import 的可复用 Go 库，不直接产出二进制。

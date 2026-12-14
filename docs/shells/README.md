@@ -1,3 +1,5 @@
+简体中文 | [English](README_EN.md) | [Русский](README_RU.md)
+
 # 小爱音箱设备脚本速查
 
 这一坨脚本是从小爱设备固件镜像 squashfs 里挑出来的——

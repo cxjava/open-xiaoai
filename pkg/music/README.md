@@ -1,3 +1,5 @@
+简体中文 | [English](README_EN.md) | [Русский](README_RU.md)
+
 # pkg/music
 
 可复用的本地音乐播放模块，目前由 [apps/chat](../../apps/chat/README.md) 集成。纯 Go 实现，无 ffmpeg 依赖，通过监听客户端上报的 `playing` 事件实现自动切歌。
