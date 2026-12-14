@@ -1,3 +1,5 @@
+简体中文 | [English](en/connection-aware-base-url-design.md) | [Русский](ru/connection-aware-base-url-design.md)
+
 # 连接感知 base_url 设计方案
 
 > 小爱音箱可在局域网或带回老家通过 Tailscale 连接，音乐播放 URL 需根据客户端连接方式返回对应地址。

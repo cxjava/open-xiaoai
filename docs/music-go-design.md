@@ -1,3 +1,5 @@
+简体中文 | [English](en/music-go-design.md) | [Русский](ru/music-go-design.md)
+
 # pkg/music 模块设计方案
 
 > ⚠️ 本文档是设计稿（历史文档），实现细节可能与当前代码有差异；配置项、默认值、口令和行为语义请以 [`pkg/music/README.md`](../pkg/music/README.md) 为准。

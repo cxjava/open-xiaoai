@@ -1,3 +1,5 @@
+简体中文 | [English](en/flash.md) | [Русский](ru/flash.md)
+
 # 小爱音箱 Pro 刷机教程
 
 > [!IMPORTANT]
